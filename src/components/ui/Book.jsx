@@ -8,14 +8,14 @@ const Book = ({ book }) => {
   const bookPath='/books/${book.id}';
   return (
     <div className="book">
-      <Link to={bookPath}>
+      <Link to={`/books/${book.id}`}>
         <figure className="book__img--wrapper">
           <img src= {book.url} 
           alt="" className="book__img" />
         </figure>
       </Link>
       <div className="book__title">
-        <Link to={bookPath} className='book__title--link'>
+        <Link to={`/books/${book.id}`} className='book__title--link'>
         {book.title}
         </Link>
       </div>
